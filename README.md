@@ -3,7 +3,7 @@
 A secure, cross-platform application built with **React Native**, **React Native for Web**, **Expo Router**, **Google OAuth 2.0 (PKCE)**, and **Supabase** that runs from a single TypeScript codebase on **Web**, **Android**, and **iOS** and restricts access exclusively to verified **`@hbplus.fit`** corporate emails.
 
 - **GitHub Repository:** https://github.com/nayandixit02/hbplus
-- **Live Web Deployment (Netlify):** https://hbplus-auth-nafq.netlify.app
+- **Netlify Ready:** Preconfigured via [`netlify.toml`](./netlify.toml) (`npx expo export --platform web` → `dist/`)
 
 ---
 
