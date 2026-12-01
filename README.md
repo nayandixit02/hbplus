@@ -3,7 +3,7 @@
 A secure, cross-platform application built with **React Native**, **React Native for Web**, **Expo Router**, **Google OAuth 2.0 (PKCE)**, and **Supabase** that runs from a single TypeScript codebase on **Web**, **Android**, and **iOS** and restricts access exclusively to verified **`@hbplus.fit`** corporate emails.
 
 - **GitHub Repository:** https://github.com/nayandixit02/hbplus
-- **Netlify Ready:** Preconfigured via [`netlify.toml`](./netlify.toml) (`npx expo export --platform web` → `dist/`)
+- **Live Web Deployment (Netlify):** https://hbplus-workspace-details.netlify.app
 
 ---
 
@@ -97,7 +97,7 @@ EXPO_PUBLIC_ADMIN_EMAILS=admin@hbplus.fit
 3. In **Supabase Dashboard → Authentication → Providers → Google**, enable Google and paste your Google Client ID & Client Secret.
 4. In **Supabase Dashboard → Authentication → URL Configuration**, add these **Redirect URLs**:
    - Web local: `http://localhost:8081/auth/callback`
-   - Web production (Netlify): `https://<your-site>.netlify.app/auth/callback`
+   - Web production (Netlify): `https://hbplus-workspace-details.netlify.app/auth/callback`
    - Mobile deep link: `hbplus://auth/callback`
 
 ### 4. Run Locally (Web & Mobile)
